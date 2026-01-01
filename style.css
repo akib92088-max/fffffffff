@@ -1,0 +1,27 @@
+.box{
+    width: 800px;
+    height: 800px;
+    border: 1px solid black;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+   
+}
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 600px;
+    height: 600px;
+    overflow: hidden;
+    object-fit: contain;
+    filter:  invert(10%) sepia(.50)   ;
+    
+    
+}
